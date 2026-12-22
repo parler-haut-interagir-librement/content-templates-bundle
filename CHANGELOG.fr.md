@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=9c9c4afbfe2633e6305ab4524d3a294dab34e489307d5f9b3a383f427e8bf36f -->
+<!-- phil-dev source-sha256=934182e625c593e7a1a738f0ded0474595c75f13691339d0916ca606d19795bd -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,21 @@
 Tous les changements notables de `phil/content-templates-bundle` sont consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.1-alpha - 2026-12-22
+
+### Modifié
+
+- Les dépendances de développement prennent `phil/helpdesk-bundle` 0.3, la version mineure qui sort avec lui, et aucune
+  plus ancienne.
+- Les dépendances de développement prennent `phil/moderation-bundle` 0.5, la version mineure qui sort avec lui, et
+  aucune plus ancienne.
+
+### Sécurité
+
+- Exige `twig/twig` 3.32.1 : la version de sécurité de Twig du 2026-12-21 corrige les avis sur les versions antérieures,
+  qui ne sont plus acceptées. Les avis corrigés : `CVE-2026-156287` (élevé), `CVE-2026-156288`, `CVE-2026-156285` et
+  `CVE-2026-156286`.
 
 ## 0.1.0-alpha - 2026-12-18
 

@@ -6,6 +6,20 @@ All notable changes to `phil/content-templates-bundle` will be documented in thi
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.1-alpha - 2026-12-22
+
+### Changed
+
+- The development requirements take `phil/helpdesk-bundle` 0.3, the minor version released with it, and no earlier one.
+- The development requirements take `phil/moderation-bundle` 0.5, the minor version released with it, and no earlier
+  one.
+
+### Security
+
+- Requires `twig/twig` 3.32.1: the security release of Twig of 2026-12-21 fixes the advisories on the earlier versions,
+  which are no longer accepted. The advisories fixed: `CVE-2026-156287` (high), `CVE-2026-156288`, `CVE-2026-156285` and
+  `CVE-2026-156286`.
+
 ## 0.1.0-alpha - 2026-12-18
 
 ### Added
