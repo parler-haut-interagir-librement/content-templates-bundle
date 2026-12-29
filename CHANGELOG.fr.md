@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=1907ca9d39300ec96f799c4ff8e355eb9d663541e3fea7486067766fa93cfc91 -->
+<!-- phil-dev source-sha256=9bd0889f4e38b7ec671cbb98c7e353a917cdbd90f46440174a0678f1bbb94913 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,25 @@
 Tous les changements notables de `phil/content-templates-bundle` sont consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.3-alpha - 2026-12-29
+
+### Modifié
+
+- Exige `phil/content-templates` 0.1.1, et aucune plus ancienne.
+
+### Corrigé
+
+- Un gabarit déplacé vers un autre contenant ou un autre usage n'est plus le gabarit par défaut de celui qu'il a quitté,
+  même s'il y revient.
+- L'aperçu d'un gabarit porte la langue du texte montré (`lang`), pour les lecteurs d'écran.
+
+### Sécurité
+
+- Refuse `phil/moderation-bundle` avant la 0.6.0-alpha quand il est installé, où MySQL faisait sortir un membre du bac à
+  sable avec un autre ; les versions antérieures ne sont plus acceptées.
+- Refuse `phil/helpdesk-bundle` avant la 0.5.0-alpha, sa dernière version de sécurité, quand il est installé ; les
+  versions antérieures ne sont plus acceptées.
 
 ## 0.1.2-alpha - 2026-12-26
 

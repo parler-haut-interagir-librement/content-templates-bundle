@@ -24,7 +24,7 @@
         "php": ">=8.5",
         "doctrine/dbal": "^4.6",
         "doctrine/orm": "^3.8",
-        "phil/content-templates": "^0.1@dev",
+        "phil/content-templates": "^0.1.1@dev",
         "symfony/config": "^8.2",
         "symfony/dependency-injection": "^8.2",
         "symfony/http-foundation": "^8.2.2",
@@ -36,15 +36,16 @@
     "require-dev": {
         "ext-pdo_sqlite": "*",
         "phil/conversation-bundle": "^0.3@dev",
-        "phil/helpdesk-bundle": "^0.4@dev",
-        "phil/moderation-bundle": "^0.5@dev",
+        "phil/helpdesk-bundle": "^0.5@dev",
+        "phil/moderation-bundle": "^0.6@dev",
         "phpunit/phpunit": "^13.4",
         "symfony/clock": "^8.2",
         "symfony/translation": "^8.2",
         "symfony/twig-bridge": "^8.2"
     },
     "conflict": {
-        "phil/helpdesk-bundle": "<0.4"
+        "phil/helpdesk-bundle": "<0.5",
+        "phil/moderation-bundle": "<0.6"
     },
     "suggest": {
         "phil/helpdesk-bundle": "Draws the canned replies of the help desk from the support replies, through TemplateCannedReplies.",

@@ -6,6 +6,25 @@ All notable changes to `phil/content-templates-bundle` will be documented in thi
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.3-alpha - 2026-12-29
+
+### Changed
+
+- Requires `phil/content-templates` 0.1.1, and no earlier one.
+
+### Fixed
+
+- A template moved to another container or another purpose is no longer the default of the one it left, even if it comes
+  back.
+- The preview of a template carries the language of the text it shows (`lang`), for screen readers.
+
+### Security
+
+- Refuses `phil/moderation-bundle` before 0.6.0-alpha when installed, where MySQL let a member out of the sandbox with
+  another; earlier versions are no longer accepted.
+- Refuses `phil/helpdesk-bundle` before 0.5.0-alpha, its latest security release, when installed; earlier versions are
+  no longer accepted.
+
 ## 0.1.2-alpha - 2026-12-26
 
 ### Changed
